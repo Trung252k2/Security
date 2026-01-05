@@ -1,4 +1,4 @@
-const API = "http://localhost:3000";
+const API = "https://backend-secu.onrender.com";
 
 async function loadRoadmap() {
   const res = await fetch(`${API}/tasks`);
